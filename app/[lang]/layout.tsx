@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { DM_Sans, Lora } from "next/font/google";
 import { notFound } from "next/navigation";
 import { CookieBanner } from "@/components/layout/cookie-banner";
@@ -82,6 +83,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         <MotionDirector />
         <Extras />
         </LocaleProvider>
+        <Analytics />
       </body>
     </html>
   );

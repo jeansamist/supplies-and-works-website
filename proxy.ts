@@ -21,6 +21,7 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Skip Next internals, API routes and files with an extension.
-  matcher: ["/((?!_next|api|opengraph-image|twitter-image|.*\\..*).*)"],
+  // Skip Next internals, Vercel internals (analytics), API routes and files
+  // with an extension.
+  matcher: ["/((?!_next|_vercel|api|opengraph-image|twitter-image|.*\\..*).*)"],
 };
